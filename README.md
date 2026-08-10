@@ -1,8 +1,6 @@
 # HTML Splitter & Joiner
 
-A pair of VS Code user tasks to manipulate web apps. 
-
-This relies on standard Node.js and global VS Code Tasks, meaning you don't need to install any heavy, bloated extensions to manage your file structure.
+A pair of VS Code user tasks to manipulate web apps.
 
 ## Prerequisites
 
