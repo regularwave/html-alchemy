@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Split Inline HTML/CSS/JS",
+            "type": "shell",
+            "command": "node <PATH_TO_YOUR_CLONED_DIRECTORY>/split.js \"${file}\"",
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Join External HTML/CSS/JS",
+            "type": "shell",
+            "command": "node <PATH_TO_YOUR_CLONED_DIRECTORY>/join.js \"${file}\"",
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
